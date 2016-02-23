@@ -1,8 +1,8 @@
 When button is pressed, call someone immediately. To do that, we attach a callback function to detect button event.
 
 ```
--- event: 1 - button pressed
---        2 - button released
+-- event: 1 - button released
+--        2 - button pressed
 --        3 - long pressed
 function on_button(event)
     if event == 1 then
